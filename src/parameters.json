@@ -1,4 +1,3 @@
 {
-  "Login": "sso login URL",
-  "DeploymentType": "deployment type"
+    "DeploymentType": "management"
 }
